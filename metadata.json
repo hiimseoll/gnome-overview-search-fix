@@ -1,0 +1,8 @@
+{
+  "uuid": "overview-search-fix@hiimseoll.kr",
+  "name": "Overview Search Fix",
+  "description": "Workarounds for GNOME 51 overview search keyboard bugs: arrow keys, Ctrl+A and Backspace stop working, and input method characters (e.g. Korean) get lost or break result navigation. Temporary until the upstream fixes land.",
+  "shell-version": ["51"],
+  "url": "https://github.com/hiimseoll/gnome-overview-search-fix",
+  "version": 1
+}
