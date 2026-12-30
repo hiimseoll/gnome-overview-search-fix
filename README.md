@@ -11,7 +11,7 @@ It is a temporary workaround. Some of these bugs already have upstream fixes und
 | 1 | Typing works, but arrow keys, Ctrl+A and Backspace stop working in the search entry, until you log out. One way to trigger it: type Korean `안녕`, press Escape, then open the search again. | [mutter#5335](https://gitlab.gnome.org/GNOME/mutter/-/issues/5335), fix in review: [mutter!5557](https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/5557). Same symptom: [mutter#5094](https://gitlab.gnome.org/GNOME/mutter/-/issues/5094), [gnome-shell#9473](https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/9473) |
 | 2 | After deleting the whole search term, the first key skips the input method (Korean `안녕` becomes `dㅏㄴ녕`). | Related: [mutter!5426](https://gitlab.gnome.org/GNOME/mutter/-/merge_requests/5426) |
 | 3 | Deleting the search term and typing again right away loses the first character (seen with Korean input). | [gnome-shell!3302](https://gitlab.gnome.org/GNOME/gnome-shell/-/merge_requests/3302), [gnome-shell#7592](https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/7592) |
-| 4 | Type `Hangul`, Ctrl+A, close the overview, open it and type `Hangul` again: the entry shows `angul`. | Not reported yet |
+| 4 | Type `Hangul`, Ctrl+A, close the overview, open it and type `Hangul` again: the entry shows `angul`. | [mutter#5362](https://gitlab.gnome.org/GNOME/mutter/-/issues/5362) |
 | 5 | With a character still in pre-edit (e.g. the last Hangul syllable), pressing Down or Tab selects a result, then the result list changes and arrow keys no longer move the selection. | Related: [gnome-shell#9564](https://gitlab.gnome.org/GNOME/gnome-shell/-/issues/9564) |
 
 How each workaround works is described at the top of [`extension.js`](extension.js).
