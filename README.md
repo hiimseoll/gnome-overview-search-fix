@@ -23,20 +23,20 @@ Fedora 45, GNOME Shell 51.2, Mutter 51.2, Wayland, IBus 1.5.35 with ibus-hangul.
 ## Install
 
 ```bash
-git clone https://github.com/hiimseoll/gnome-overview-search-fix.git ~/.local/share/gnome-shell/extensions/overview-search-fix@hiimseoll.kr
+git clone https://github.com/hiimseoll/gnome-overview-search-fix.git ~/.local/share/gnome-shell/extensions/overview-search-fix@hiimseoll
 ```
 
 Log out and back in, then:
 
 ```bash
-gnome-extensions enable overview-search-fix@hiimseoll.kr
+gnome-extensions enable overview-search-fix@hiimseoll
 ```
 
 To remove it:
 
 ```bash
-gnome-extensions disable overview-search-fix@hiimseoll.kr
-rm -r ~/.local/share/gnome-shell/extensions/overview-search-fix@hiimseoll.kr
+gnome-extensions disable overview-search-fix@hiimseoll
+rm -r ~/.local/share/gnome-shell/extensions/overview-search-fix@hiimseoll
 ```
 
 ## Limitations
